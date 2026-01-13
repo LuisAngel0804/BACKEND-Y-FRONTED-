@@ -1,0 +1,34 @@
+.patient-form-header {
+  background: #136a70;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.patient-form-header input {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.btn-finish {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  padding: 20px 40px;
+  background-color: #136a70;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+.btn-finish:hover {
+  background-color: #0e4e53;
+}
